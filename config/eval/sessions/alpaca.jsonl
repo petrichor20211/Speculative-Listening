@@ -1,0 +1,100 @@
+{"id": "alpaca_0", "task": "aqa", "wav": "alpaca/alpaca_0.wav", "seconds": 15.288, "category": "alpaca", "question": "What are the names of some famous actors that started their careers on Broadway?"}
+{"id": "alpaca_1", "task": "aqa", "wav": "alpaca/alpaca_1.wav", "seconds": 13.596, "category": "alpaca", "question": "How did United States states get their names?"}
+{"id": "alpaca_2", "task": "aqa", "wav": "alpaca/alpaca_2.wav", "seconds": 19.68, "category": "alpaca", "question": "Hello, my sister and her girlfriends want me to play kickball with them. Can you explain how the game is played, so they do not take advantage of me?"}
+{"id": "alpaca_3", "task": "aqa", "wav": "alpaca/alpaca_3.wav", "seconds": 13.56, "category": "alpaca", "question": "What is some cool music from the nineteen twenties?"}
+{"id": "alpaca_4", "task": "aqa", "wav": "alpaca/alpaca_4.wav", "seconds": 12.66, "category": "alpaca", "question": "How do I wrap a present neatly?"}
+{"id": "alpaca_5", "task": "aqa", "wav": "alpaca/alpaca_5.wav", "seconds": 13.344, "category": "alpaca", "question": "How do I dice without slicing my finger"}
+{"id": "alpaca_6", "task": "aqa", "wav": "alpaca/alpaca_6.wav", "seconds": 17.844, "category": "alpaca", "question": "Hello, I am trying to solve a crossword puzzle, but I have never done one of these before. Can you help me out?"}
+{"id": "alpaca_7", "task": "aqa", "wav": "alpaca/alpaca_7.wav", "seconds": 12.012, "category": "alpaca", "question": "Who is Larry Page?"}
+{"id": "alpaca_8", "task": "aqa", "wav": "alpaca/alpaca_8.wav", "seconds": 13.452, "category": "alpaca", "question": "What are different drawers I should have for clothes?"}
+{"id": "alpaca_9", "task": "aqa", "wav": "alpaca/alpaca_9.wav", "seconds": 23.928, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Georgian dishes. Can you give me a recipe for Kubdari?"}
+{"id": "alpaca_10", "task": "aqa", "wav": "alpaca/alpaca_10.wav", "seconds": 15.864, "category": "alpaca", "question": "Do you think retinoid is effective on removing the acne? Because I have a lot of it."}
+{"id": "alpaca_11", "task": "aqa", "wav": "alpaca/alpaca_11.wav", "seconds": 14.748, "category": "alpaca", "question": "I am trying to teach myself to have nicer handwriting. Can you help?"}
+{"id": "alpaca_12", "task": "aqa", "wav": "alpaca/alpaca_12.wav", "seconds": 23.928, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Somali dishes. Can you give me a recipe for Canjeero?"}
+{"id": "alpaca_13", "task": "aqa", "wav": "alpaca/alpaca_13.wav", "seconds": 13.308, "category": "alpaca", "question": "What are the best exercises for beginners?"}
+{"id": "alpaca_14", "task": "aqa", "wav": "alpaca/alpaca_14.wav", "seconds": 14.496, "category": "alpaca", "question": "Do you know why turkeys became the official food of Thanksgiving?"}
+{"id": "alpaca_15", "task": "aqa", "wav": "alpaca/alpaca_15.wav", "seconds": 13.164, "category": "alpaca", "question": "I want to get better at networking at work"}
+{"id": "alpaca_16", "task": "aqa", "wav": "alpaca/alpaca_16.wav", "seconds": 13.308, "category": "alpaca", "question": "Are there any weird Christmas traditions?"}
+{"id": "alpaca_17", "task": "aqa", "wav": "alpaca/alpaca_17.wav", "seconds": 15.828, "category": "alpaca", "question": "Hi, I am interested in learning to play badminton. Can you explain the game to me?"}
+{"id": "alpaca_18", "task": "aqa", "wav": "alpaca/alpaca_18.wav", "seconds": 14.028, "category": "alpaca", "question": "Do you know why cats always rub up against your legs?"}
+{"id": "alpaca_19", "task": "aqa", "wav": "alpaca/alpaca_19.wav", "seconds": 19.644, "category": "alpaca", "question": "I am going to try to roast a pig at home for Thanksgiving this year. What equipment and techniques do I need to successfully get a pig roasted?"}
+{"id": "alpaca_20", "task": "aqa", "wav": "alpaca/alpaca_20.wav", "seconds": 13.308, "category": "alpaca", "question": "Help me find a good rated electric saw."}
+{"id": "alpaca_21", "task": "aqa", "wav": "alpaca/alpaca_21.wav", "seconds": 14.172, "category": "alpaca", "question": "What are some artists I might like if I like Billy Joel?"}
+{"id": "alpaca_22", "task": "aqa", "wav": "alpaca/alpaca_22.wav", "seconds": 13.416, "category": "alpaca", "question": "What type of soil is suitable for cactus?"}
+{"id": "alpaca_23", "task": "aqa", "wav": "alpaca/alpaca_23.wav", "seconds": 12.444, "category": "alpaca", "question": "How do you become an author?"}
+{"id": "alpaca_24", "task": "aqa", "wav": "alpaca/alpaca_24.wav", "seconds": 12.984, "category": "alpaca", "question": "What breed of dog is the smallest?"}
+{"id": "alpaca_25", "task": "aqa", "wav": "alpaca/alpaca_25.wav", "seconds": 13.812, "category": "alpaca", "question": "What are some species of bears that are now extinct?"}
+{"id": "alpaca_26", "task": "aqa", "wav": "alpaca/alpaca_26.wav", "seconds": 12.66, "category": "alpaca", "question": "What causes the northern lights?"}
+{"id": "alpaca_27", "task": "aqa", "wav": "alpaca/alpaca_27.wav", "seconds": 16.44, "category": "alpaca", "question": "What are some good foods to eat when you are sick? I am looking for something to make my girlfriend to eat."}
+{"id": "alpaca_28", "task": "aqa", "wav": "alpaca/alpaca_28.wav", "seconds": 13.416, "category": "alpaca", "question": "Why is Kobe beef so damn expensive?"}
+{"id": "alpaca_29", "task": "aqa", "wav": "alpaca/alpaca_29.wav", "seconds": 12.66, "category": "alpaca", "question": "How do I clean my armpits?"}
+{"id": "alpaca_30", "task": "aqa", "wav": "alpaca/alpaca_30.wav", "seconds": 12.372, "category": "alpaca", "question": "How do I detail a car?"}
+{"id": "alpaca_31", "task": "aqa", "wav": "alpaca/alpaca_31.wav", "seconds": 14.784, "category": "alpaca", "question": "I am going to make pumpkin pie for the first time. Can you help me?"}
+{"id": "alpaca_32", "task": "aqa", "wav": "alpaca/alpaca_32.wav", "seconds": 13.164, "category": "alpaca", "question": "What kind of foods do they eat in Thailand"}
+{"id": "alpaca_33", "task": "aqa", "wav": "alpaca/alpaca_33.wav", "seconds": 13.416, "category": "alpaca", "question": "What are some good browser alternatives to Chrome?"}
+{"id": "alpaca_34", "task": "aqa", "wav": "alpaca/alpaca_34.wav", "seconds": 13.416, "category": "alpaca", "question": "Who created the Superman cartoon character?"}
+{"id": "alpaca_35", "task": "aqa", "wav": "alpaca/alpaca_35.wav", "seconds": 11.904, "category": "alpaca", "question": "What is Atlantis?"}
+{"id": "alpaca_36", "task": "aqa", "wav": "alpaca/alpaca_36.wav", "seconds": 12.48, "category": "alpaca", "question": "How do I make escargot?"}
+{"id": "alpaca_37", "task": "aqa", "wav": "alpaca/alpaca_37.wav", "seconds": 13.452, "category": "alpaca", "question": "What exactly causes volcanoes to form?"}
+{"id": "alpaca_38", "task": "aqa", "wav": "alpaca/alpaca_38.wav", "seconds": 17.556, "category": "alpaca", "question": "Hello, I have some falafel, but no tahini to put on them. Can you give me a recipe for making tahini?"}
+{"id": "alpaca_39", "task": "aqa", "wav": "alpaca/alpaca_39.wav", "seconds": 14.244, "category": "alpaca", "question": "Should I get my children a nanny? I am so exhausted."}
+{"id": "alpaca_40", "task": "aqa", "wav": "alpaca/alpaca_40.wav", "seconds": 12.48, "category": "alpaca", "question": "When was Canada colonized?"}
+{"id": "alpaca_41", "task": "aqa", "wav": "alpaca/alpaca_41.wav", "seconds": 12.696, "category": "alpaca", "question": "How can I use my phone less?"}
+{"id": "alpaca_42", "task": "aqa", "wav": "alpaca/alpaca_42.wav", "seconds": 16.872, "category": "alpaca", "question": "How did mankind discover that the earth was spherical, and why did they initially believe it to be flat?"}
+{"id": "alpaca_43", "task": "aqa", "wav": "alpaca/alpaca_43.wav", "seconds": 11.94, "category": "alpaca", "question": "What is Gremolata?"}
+{"id": "alpaca_44", "task": "aqa", "wav": "alpaca/alpaca_44.wav", "seconds": 13.416, "category": "alpaca", "question": "Why did humans evolve to believe in God?"}
+{"id": "alpaca_45", "task": "aqa", "wav": "alpaca/alpaca_45.wav", "seconds": 12.732, "category": "alpaca", "question": "What should I build a cabin out of?"}
+{"id": "alpaca_46", "task": "aqa", "wav": "alpaca/alpaca_46.wav", "seconds": 14.676, "category": "alpaca", "question": "Why do a lot of scientists not believe in God or Satan?"}
+{"id": "alpaca_47", "task": "aqa", "wav": "alpaca/alpaca_47.wav", "seconds": 24.072, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Mauritian dishes. Can you give me a recipe for Mine Fried?"}
+{"id": "alpaca_48", "task": "aqa", "wav": "alpaca/alpaca_48.wav", "seconds": 12.948, "category": "alpaca", "question": "Why can I see the moon during the day?"}
+{"id": "alpaca_49", "task": "aqa", "wav": "alpaca/alpaca_49.wav", "seconds": 12.948, "category": "alpaca", "question": "How do I take care of a wooden table?"}
+{"id": "alpaca_50", "task": "aqa", "wav": "alpaca/alpaca_50.wav", "seconds": 13.344, "category": "alpaca", "question": "What year was the Yamato Battleship built?"}
+{"id": "alpaca_51", "task": "aqa", "wav": "alpaca/alpaca_51.wav", "seconds": 14.964, "category": "alpaca", "question": "Did they ever announce the release date for the new Elder Scrolls game?"}
+{"id": "alpaca_52", "task": "aqa", "wav": "alpaca/alpaca_52.wav", "seconds": 23.964, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Danish dishes. Can you give me a recipe for Flæskesteg?"}
+{"id": "alpaca_53", "task": "aqa", "wav": "alpaca/alpaca_53.wav", "seconds": 15.756, "category": "alpaca", "question": "Please tell me about the romantic relationship between Julius Caesar and Cleopatra."}
+{"id": "alpaca_54", "task": "aqa", "wav": "alpaca/alpaca_54.wav", "seconds": 16.044, "category": "alpaca", "question": "Hello, I am in the mood for a Bloody Mary. Can you give me a recipe for making one?"}
+{"id": "alpaca_55", "task": "aqa", "wav": "alpaca/alpaca_55.wav", "seconds": 13.344, "category": "alpaca", "question": "What are some famous world music artists?"}
+{"id": "alpaca_56", "task": "aqa", "wav": "alpaca/alpaca_56.wav", "seconds": 13.2, "category": "alpaca", "question": "What are some good ways to spread ashes?"}
+{"id": "alpaca_57", "task": "aqa", "wav": "alpaca/alpaca_57.wav", "seconds": 24.072, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Ukrainian dishes. Can you give me a recipe for Okroshka?"}
+{"id": "alpaca_58", "task": "aqa", "wav": "alpaca/alpaca_58.wav", "seconds": 23.784, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Danish dishes. Can you give me a recipe for Cold Bowl?"}
+{"id": "alpaca_59", "task": "aqa", "wav": "alpaca/alpaca_59.wav", "seconds": 18.744, "category": "alpaca", "question": "I have read the book \"The Twelve Caesars\" by Suetonius, a few times. I am curious about the context, of when he wrote."}
+{"id": "alpaca_60", "task": "aqa", "wav": "alpaca/alpaca_60.wav", "seconds": 13.056, "category": "alpaca", "question": "Please tell me the history of Walt Disney."}
+{"id": "alpaca_61", "task": "aqa", "wav": "alpaca/alpaca_61.wav", "seconds": 14.28, "category": "alpaca", "question": "Can you help me figure out how to sew a button on a shirt?"}
+{"id": "alpaca_62", "task": "aqa", "wav": "alpaca/alpaca_62.wav", "seconds": 15.9, "category": "alpaca", "question": "How did serial killers get away with murder for so long in the seventies and eighties?"}
+{"id": "alpaca_63", "task": "aqa", "wav": "alpaca/alpaca_63.wav", "seconds": 12.516, "category": "alpaca", "question": "How do I make apple juice?"}
+{"id": "alpaca_64", "task": "aqa", "wav": "alpaca/alpaca_64.wav", "seconds": 24.864, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Israeli dishes. Can you give me a recipe for Israeli Cheese Bourekas?"}
+{"id": "alpaca_65", "task": "aqa", "wav": "alpaca/alpaca_65.wav", "seconds": 12.696, "category": "alpaca", "question": "How can I make bubble solution?"}
+{"id": "alpaca_66", "task": "aqa", "wav": "alpaca/alpaca_66.wav", "seconds": 12.84, "category": "alpaca", "question": "How to make frosting with Crisco"}
+{"id": "alpaca_67", "task": "aqa", "wav": "alpaca/alpaca_67.wav", "seconds": 24.576, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Tunisian dishes. Can you give me a recipe for Tunisian Kammounia?"}
+{"id": "alpaca_68", "task": "aqa", "wav": "alpaca/alpaca_68.wav", "seconds": 14.244, "category": "alpaca", "question": "I want to learn more about airplanes. How were they created?"}
+{"id": "alpaca_69", "task": "aqa", "wav": "alpaca/alpaca_69.wav", "seconds": 14.352, "category": "alpaca", "question": "Can you tell me a very easy way to clean a shower head?"}
+{"id": "alpaca_70", "task": "aqa", "wav": "alpaca/alpaca_70.wav", "seconds": 17.016, "category": "alpaca", "question": "Please give me a list of planets in our solar system. I am going to choose which one I want to know more."}
+{"id": "alpaca_71", "task": "aqa", "wav": "alpaca/alpaca_71.wav", "seconds": 14.028, "category": "alpaca", "question": "Who was the first lead vocal for the rock band Starship?"}
+{"id": "alpaca_72", "task": "aqa", "wav": "alpaca/alpaca_72.wav", "seconds": 20.22, "category": "alpaca", "question": "I need to get my nephew a birthday gift. I am thinking of giving him a game for his Nintendo Switch. Can you give me a few options that came out recently?"}
+{"id": "alpaca_73", "task": "aqa", "wav": "alpaca/alpaca_73.wav", "seconds": 14.028, "category": "alpaca", "question": "What is the best way to defrost a refrigerator freezer?"}
+{"id": "alpaca_74", "task": "aqa", "wav": "alpaca/alpaca_74.wav", "seconds": 14.496, "category": "alpaca", "question": "What are some toys I can buy my kids for imaginative play?"}
+{"id": "alpaca_75", "task": "aqa", "wav": "alpaca/alpaca_75.wav", "seconds": 13.308, "category": "alpaca", "question": "How do I know if my house has a water leak?"}
+{"id": "alpaca_76", "task": "aqa", "wav": "alpaca/alpaca_76.wav", "seconds": 24.144, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Uruguayan dishes. Can you give me a recipe for Vitel tone?"}
+{"id": "alpaca_77", "task": "aqa", "wav": "alpaca/alpaca_77.wav", "seconds": 24.18, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Indonesian dishes. Can you give me a recipe for Opor Ayam?"}
+{"id": "alpaca_78", "task": "aqa", "wav": "alpaca/alpaca_78.wav", "seconds": 13.776, "category": "alpaca", "question": "What do the different octane values of gasoline mean?"}
+{"id": "alpaca_79", "task": "aqa", "wav": "alpaca/alpaca_79.wav", "seconds": 12.804, "category": "alpaca", "question": "How can I fix a leaking roof?"}
+{"id": "alpaca_80", "task": "aqa", "wav": "alpaca/alpaca_80.wav", "seconds": 17.268, "category": "alpaca", "question": "I have a hard time falling asleep. Is there any type of music that can help me fall asleep faster?"}
+{"id": "alpaca_81", "task": "aqa", "wav": "alpaca/alpaca_81.wav", "seconds": 13.524, "category": "alpaca", "question": "What are places to visit in Montgomery, Alabama?"}
+{"id": "alpaca_82", "task": "aqa", "wav": "alpaca/alpaca_82.wav", "seconds": 17.664, "category": "alpaca", "question": "Hello, I have decided to keep a rat as a pet. How do I house, feed, and otherwise care for it?"}
+{"id": "alpaca_83", "task": "aqa", "wav": "alpaca/alpaca_83.wav", "seconds": 12.696, "category": "alpaca", "question": "How do you get water in the desert?"}
+{"id": "alpaca_84", "task": "aqa", "wav": "alpaca/alpaca_84.wav", "seconds": 13.488, "category": "alpaca", "question": "How do I get better at aiming with my slingshot?"}
+{"id": "alpaca_85", "task": "aqa", "wav": "alpaca/alpaca_85.wav", "seconds": 24.864, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Argentinian dishes. Can you give me a recipe for Milanesa de peceto?"}
+{"id": "alpaca_86", "task": "aqa", "wav": "alpaca/alpaca_86.wav", "seconds": 19.104, "category": "alpaca", "question": "I have my grandfather's antique fountain pen and a bottle of ink, but have never done this before. Can you tell me how to refill the fountain pen?"}
+{"id": "alpaca_87", "task": "aqa", "wav": "alpaca/alpaca_87.wav", "seconds": 15.324, "category": "alpaca", "question": "Hi, I would like to play ice hockey. Can you explain how the game works?"}
+{"id": "alpaca_88", "task": "aqa", "wav": "alpaca/alpaca_88.wav", "seconds": 12.516, "category": "alpaca", "question": "What is Kevlar made out of?"}
+{"id": "alpaca_89", "task": "aqa", "wav": "alpaca/alpaca_89.wav", "seconds": 15.576, "category": "alpaca", "question": "Hi, I would like to learn how to play racquetball. Can you explain the game to me?"}
+{"id": "alpaca_90", "task": "aqa", "wav": "alpaca/alpaca_90.wav", "seconds": 14.352, "category": "alpaca", "question": "What are some good books to buy for a science fiction fan?"}
+{"id": "alpaca_91", "task": "aqa", "wav": "alpaca/alpaca_91.wav", "seconds": 13.02, "category": "alpaca", "question": "When were smart phones first made?"}
+{"id": "alpaca_92", "task": "aqa", "wav": "alpaca/alpaca_92.wav", "seconds": 15.288, "category": "alpaca", "question": "Hi, I would like to learn to bake challah. Can you give me a recipe for that?"}
+{"id": "alpaca_93", "task": "aqa", "wav": "alpaca/alpaca_93.wav", "seconds": 13.524, "category": "alpaca", "question": "Did Facebook Corporation change its name?"}
+{"id": "alpaca_94", "task": "aqa", "wav": "alpaca/alpaca_94.wav", "seconds": 24.144, "category": "alpaca", "question": "I like to host guests at my home from time to time, and I am gathering recipes of different dishes and drinks to keep things interesting. I am interested in trying some Hong Kong dishes. Can you give me a recipe for Tong Sui?"}
+{"id": "alpaca_95", "task": "aqa", "wav": "alpaca/alpaca_95.wav", "seconds": 17.484, "category": "alpaca", "question": "I want to start saving some money by growing my own food. Can I do this during the winter with an indoor garden?"}
+{"id": "alpaca_96", "task": "aqa", "wav": "alpaca/alpaca_96.wav", "seconds": 13.164, "category": "alpaca", "question": "How can I spice things up in the bedroom?"}
+{"id": "alpaca_97", "task": "aqa", "wav": "alpaca/alpaca_97.wav", "seconds": 13.74, "category": "alpaca", "question": "Is human blood ever any color other than red?"}
+{"id": "alpaca_98", "task": "aqa", "wav": "alpaca/alpaca_98.wav", "seconds": 13.848, "category": "alpaca", "question": "Please tell me about pearls. Where are they found?"}
+{"id": "alpaca_99", "task": "aqa", "wav": "alpaca/alpaca_99.wav", "seconds": 12.876, "category": "alpaca", "question": "What are some herbs I can dry out?"}

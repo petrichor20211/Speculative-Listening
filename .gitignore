@@ -23,4 +23,4 @@ skills-lock.json
 config/eval/local.yaml
 outputs/
 logs/
-sessions/
+/sessions/

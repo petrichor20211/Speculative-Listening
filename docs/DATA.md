@@ -41,7 +41,7 @@ The builder reads every manifest, locates each session's source sample by its id
 writes `<sessions>/<task>/<id>.wav`. The `question` field of the manifest is checked against the source text
 and mismatches are reported, so a changed upstream release is noticed. Full-Duplex-Bench is fetched by hand
 from its repository (v1 / v1.5) and the download link it gives (v3) into `fdb_data`; the builder finds
-`<category>/<sample>/input.wav` (v1 / v1.5) and the v3 recording named after the session id anywhere under it.
+`<category>/<sample>/input.wav` (v1 / v1.5) and `<session id>/input.wav` (v3) anywhere under it.
 
 ## Sources and licences
 

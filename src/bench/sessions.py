@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import functools
 import io
 import json
 import re
@@ -34,6 +35,22 @@ def find_one(root: Path, pattern: str) -> Path:
     if not hits:
         raise FileNotFoundError(f"no {pattern} under {root}")
     return hits[0]
+
+
+@functools.cache
+def fdb_inputs() -> dict[str, Path]:
+    """Every ``input.wav`` under ``fdb_data``, found in one walk and keyed by ``<dir>/<dir>`` and ``<dir>``."""
+    index: dict[str, Path] = {}
+    for wav in sorted(path("fdb_data").rglob("input.wav")):
+        index.setdefault(f"{wav.parent.parent.name}/{wav.parent.name}", wav)
+        index.setdefault(wav.parent.name, wav)
+    return index
+
+
+def fdb_input(key: str) -> Path:
+    if key not in fdb_inputs():
+        raise FileNotFoundError(f"no {key}/input.wav under {path('fdb_data')}")
+    return fdb_inputs()[key]
 
 
 def normalized(text: str | None) -> str:
@@ -85,12 +102,12 @@ class Builder:
         """v1 / v1.5: ``<category>/<sample>/input.wav`` under ``fdb_data``; the id is ``<category>_<sample>``."""
         for row in self.rows:
             category, sample = row["id"].rsplit("_", 1)
-            self.write(row, read_mono_16k(find_one(path("fdb_data"), f"{category}/{sample}/input.wav")))
+            self.write(row, read_mono_16k(fdb_input(f"{category}/{sample}")))
 
     def fdb_v3(self) -> None:
-        """v3: the user recording named after the session id, anywhere under ``fdb_data``."""
+        """v3: ``<session id>/input.wav`` under ``fdb_data``, as released."""
         for row in self.rows:
-            self.write(row, read_mono_16k(find_one(path("fdb_data"), f"{row['id']}.*")))
+            self.write(row, read_mono_16k(fdb_input(row["id"])))
 
     def run(self) -> None:
         {"webq": self.openaudiobench, "llamaq": self.openaudiobench, "triviaqa": self.openaudiobench,

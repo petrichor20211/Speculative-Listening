@@ -26,6 +26,14 @@ def path(key: str) -> Path:
     return Path(os.path.expandvars(value)).expanduser()
 
 
+def optional(key: str) -> str:
+    """``path(key)`` as a string, or an empty string when ``key`` is not set."""
+    try:
+        return str(path(key))
+    except KeyError:
+        return ""
+
+
 def session_wav(wav: str) -> Path:
     """A session's audio; the manifests give it relative to the ``sessions`` root."""
     given = Path(wav)

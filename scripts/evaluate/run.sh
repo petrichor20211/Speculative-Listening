@@ -2,8 +2,8 @@
 # One replay job in the background: scripts/evaluate/run.sh <target> <gpu> <shard i/n> <run> <sessions.jsonl> <methods> [args...]
 #   target: slm | gander | venus | lws;  methods: comma-separated (docs/BENCH.md)
 # Timing is end-to-end wall clock on the GPU: run one job per GPU. Writes <outputs>/<run>/<method>.<i>.jsonl and
-# the log <outputs>/<run>/logs/run.<i>of<n>.log and its exit code to status.<i>of<n> (SPECLISTEN_LOGS=<dir> keeps logs
-# elsewhere); prints the pid.
+# the log <logs>/<run>/run.<i>of<n>.log and its exit code to status.<i>of<n> (<logs> = the ``logs`` key; unset, logs
+# go to <outputs>/<run>/logs); prints the pid.
 set -euo pipefail
 target=$1; gpu=$2; shard=$3; run=$4; sessions=$5; methods=$6; shift 6
 root=$(cd "$(dirname "$0")/../.." && pwd)
@@ -14,10 +14,10 @@ case $target in  # each runtime runs in its own interpreter with its repository 
   lws)    interpreter=python_lws;    repos=(lws_repo) ;;
   *) echo "unknown target $target" >&2; exit 2 ;;
 esac
-{ read -r outputs; read -r py; read -r extra; } < <(python3 -c 'import sys; from speclisten.paths import path
-print(path("outputs"), path(sys.argv[1]), ":".join(str(path(k)) for k in sys.argv[2:]), sep="\n")' "$interpreter" "${repos[@]}")
+{ read -r outputs; read -r logs; read -r py; read -r extra; } < <(python3 -c 'import sys; from speclisten.paths import optional, path
+print(path("outputs"), optional("logs"), path(sys.argv[1]), ":".join(str(path(k)) for k in sys.argv[2:]), sep="\n")' "$interpreter" "${repos[@]}")
 [ -n "$outputs" ] && [ -n "$py" ] || exit 1
-out=$outputs/$run; log=${SPECLISTEN_LOGS:+$SPECLISTEN_LOGS/$run}; log=${log:-$out/logs}
+out=$outputs/$run; log=${logs:+$logs/$run}; log=${log:-$out/logs}
 mkdir -p "$out" "$log"
 # PYTHONSAFEPATH keeps the working directory off sys.path: the Streaming SLM's model code is the ``src`` package of
 # duplex_repo, which this repository's src/ would shadow. The package itself is installed in every interpreter.

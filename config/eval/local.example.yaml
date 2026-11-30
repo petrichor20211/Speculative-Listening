@@ -18,6 +18,7 @@ minicpmo_base: /path/to/MiniCPM-o-4_5
 fdb_data: /path/to/Full-Duplex-Bench                    # v1 / v1.5 / v3 as downloaded (session builder)
 sessions: /path/to/sessions                             # replay audio <task>/<id>.wav, built by speclisten.bench.sessions
 outputs: /path/to/outputs                               # run directories
+logs: /path/to/logs                                     # run logs <logs>/<run>/ (unset: <outputs>/<run>/logs)
 
 # Interpreters: the three runtimes need different stacks (envs/)
 python_duplex: /path/to/envs/duplex/bin/python          # Streaming SLM

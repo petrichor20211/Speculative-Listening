@@ -7,12 +7,13 @@
 set -u
 jobs=$1; gpu=$2; lane=$3
 root=$(cd "$(dirname "$0")/../.." && pwd)
-outputs=$(python3 -c 'from speclisten.paths import path; print(path("outputs"))') || exit 1
+{ read -r outputs; read -r logs; } < <(python3 -c 'from speclisten.paths import optional, path; print(path("outputs"), optional("logs"), sep="\n")')
+[ -n "$outputs" ] || exit 1
 while true; do
   claimed=0
   while read -r target run n sessions methods extra; do
     [ -z "${target:-}" ] && continue; [ "${target:0:1}" = "#" ] && continue
-    log=${SPECLISTEN_LOGS:+$SPECLISTEN_LOGS/$run}; log=${log:-$outputs/$run/logs}; mkdir -p "$log"
+    log=${logs:+$logs/$run}; log=${log:-$outputs/$run/logs}; mkdir -p "$log"
     for ((g = 0; g < n; g++)); do
       [ -f "$log/done.${g}of$n" ] && continue
       [ "$(ls "$log"/failed.${g}of$n.* 2>/dev/null | wc -l)" -ge 2 ] && continue  # failed twice: leave it

@@ -96,7 +96,7 @@ python -m speclisten.bench.analyses OUT results/      # every table of the paper
 ```
 
 `<shard i/n>` takes every n-th session starting at i; the shards of a run write `<outputs>/<run>/<method>.<i>.jsonl`
-and their logs go to `<outputs>/<run>/logs/` (or `$SPECLISTEN_LOGS/<run>/`). `run.sh` puts the target's runtime
+and their logs go to `<logs>/<run>/` (the `logs` key; unset, `<outputs>/<run>/logs/`). `run.sh` puts the target's runtime
 repository on `PYTHONPATH` and runs `speclisten.bench.replay` in the target's interpreter, pinned to the GPU's NUMA
 node when `numactl` exists (`PIN=0` turns it off); both locations come from `config/eval/local.yaml`. Replay
 arguments after the methods are passed through (`--dtype float32`, `--seed N`).
